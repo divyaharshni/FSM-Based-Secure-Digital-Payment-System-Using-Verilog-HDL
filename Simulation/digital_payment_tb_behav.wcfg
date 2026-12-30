@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_digital_payment_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_digital_payment" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="169,996 ps"></ZoomStartTime>
+      <ZoomEndTime time="170,002 ps"></ZoomEndTime>
+      <Cursor1Time time="170,000 ps"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="160"></NameColumnWidth>
+      <ValueColumnWidth column_width="115"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="11" />
+   <wvobject fp_name="/tb_digital_payment/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_digital_payment/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_digital_payment/card" type="logic">
+      <obj_property name="ElementShortName">card</obj_property>
+      <obj_property name="ObjectShortName">card</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_digital_payment/pin_submit" type="logic">
+      <obj_property name="ElementShortName">pin_submit</obj_property>
+      <obj_property name="ObjectShortName">pin_submit</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_digital_payment/pin_correct" type="logic">
+      <obj_property name="ElementShortName">pin_correct</obj_property>
+      <obj_property name="ObjectShortName">pin_correct</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_digital_payment/amount_submit" type="logic">
+      <obj_property name="ElementShortName">amount_submit</obj_property>
+      <obj_property name="ObjectShortName">amount_submit</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_digital_payment/balance_ok" type="logic">
+      <obj_property name="ElementShortName">balance_ok</obj_property>
+      <obj_property name="ObjectShortName">balance_ok</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_digital_payment/ack" type="logic">
+      <obj_property name="ElementShortName">ack</obj_property>
+      <obj_property name="ObjectShortName">ack</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_digital_payment/payment_done" type="logic">
+      <obj_property name="ElementShortName">payment_done</obj_property>
+      <obj_property name="ObjectShortName">payment_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_digital_payment/payment_error" type="logic">
+      <obj_property name="ElementShortName">payment_error</obj_property>
+      <obj_property name="ObjectShortName">payment_error</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_digital_payment/state_led" type="array">
+      <obj_property name="ElementShortName">state_led[2:0]</obj_property>
+      <obj_property name="ObjectShortName">state_led[2:0]</obj_property>
+   </wvobject>
+</wave_config>
