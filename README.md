@@ -469,7 +469,7 @@ failed transactions through LEDs.
 
 ### Project Demonstration Video
 
-[▶ Watch the Secure Digital Payment System Demo](https://drive.google.com/file/d/1tB9MtV7CByqw0h5ujbGqzaFivUSfeZYF/view?usp=drivesdk)
+[▶ FSM VIDEO](https://drive.google.com/file/d/1tB9MtV7CByqw0h5ujbGqzaFivUSfeZYF/view?usp=drivesdk)
 
 
 ## 22. Author
