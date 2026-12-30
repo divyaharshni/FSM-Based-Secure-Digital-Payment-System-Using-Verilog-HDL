@@ -1,6 +1,4 @@
 [README.md](https://github.com/user-attachments/files/37002601/README.md)
-# FSM-Based-Secure-Digital-Payment-System-Using-Verilog-HDL
-Designed and implemented an 8-state FSM-based digital payment system using Verilog HDL on an FPGA board. The system simulates card detection, PIN verification, amount submission, and balance checking, indicating successful or failed transactions through LEDs.
 # FSM-Based Secure Digital Payment System
 
 A Verilog HDL-based digital payment controller implemented on a Boolean
